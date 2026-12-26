@@ -1,0 +1,72 @@
+.lm299-replay-card{position:relative;isolation:isolate;overflow:hidden;display:grid;gap:12px;padding:18px!important;border:1px solid #46c69b!important;border-radius:21px;background:linear-gradient(145deg,#104838,#092b25 62%,#08231f)!important;color:#effff6!important;box-shadow:inset 0 0 23px #32e0ad12,0 0 20px #1fd7a025;animation:lm299-card-glow 5.5s ease-in-out infinite}
+.lm299-replay-card:before{content:"";height:5px;position:absolute;top:0;left:12px;right:12px;background:repeating-linear-gradient(135deg,#ceab4d 0 9px,#17241d 9px 18px);border-radius:4px;opacity:.8}
+.lm299-replay-card .lm299-replay-description{display:grid;grid-template-columns:48px 1fr;align-items:center;gap:12px}
+.lm299-replay-card h2{color:#f2fff9!important;font-size:1.1rem;margin:0 0 5px}
+.lm299-replay-card p{color:#b9d8cd!important;margin:0;font-size:.88rem;line-height:1.4}
+.lm299-replay-icon{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#24775a,#0b352c);border:1px solid #59e4af;box-shadow:0 0 17px #35ffc54d;color:#9fffd7}
+.lm299-replay-icon svg{width:23px;height:23px}
+.lm299-replay-card button{width:100%;display:flex;align-items:center;justify-content:center;gap:10px;min-height:44px;border-radius:12px!important;font-weight:750}
+@keyframes lm299-card-glow{0%,100%{box-shadow:inset 0 0 23px #32e0ad12,0 0 12px #1fd7a020}50%{box-shadow:inset 0 0 25px #32e0ad20,0 0 25px #1fd7a04d}}
+body.lm299-tutorial-open{overflow:hidden}
+#lm299Tutorial{box-sizing:border-box!important;position:fixed!important;inset:0!important;width:100%!important;height:100%!important;height:100dvh!important;max-width:none!important;max-height:none!important;margin:0!important;padding:0!important;border:0!important;border-radius:0!important;box-shadow:none!important;animation:none!important;color:#f1fff8!important;background:radial-gradient(ellipse at 52% 37%,#0d583e5c,transparent 55%),linear-gradient(160deg,#071c1a,#041713 60%,#07261e)!important;overflow:auto!important;overscroll-behavior:contain;font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color-scheme:dark;z-index:10000}
+#lm299Tutorial:not([open]),#lm299Tutorial [hidden]{display:none!important}
+#lm299Tutorial::backdrop{background:#031713;backdrop-filter:none}
+#lm299Tutorial .lm299-screen{box-sizing:border-box;max-width:560px;min-height:100%;margin:auto;padding:max(20px,env(safe-area-inset-top)) 22px max(20px,env(safe-area-inset-bottom));position:relative;isolation:isolate}
+#lm299Tutorial .lm299-intro{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:12px}
+#lm299Tutorial .lm299-intro:before{content:"";position:fixed;z-index:-1;inset:0;pointer-events:none;background:repeating-linear-gradient(135deg,#b6ffdb04 0 1px,transparent 1px 5px),linear-gradient(148deg,transparent 19%,#08d99f20 20%,#aeffde65 20.3%,#0ac18114 20.7%,transparent 25%),linear-gradient(148deg,transparent 73%,#09e5ad34 73.4%,transparent 75%);opacity:.8}
+#lm299Tutorial .lm299-brand{font-size:clamp(30px,7vw,48px);font-weight:850;letter-spacing:-.07em;line-height:1.12;text-shadow:0 0 22px #90ffcd30}
+#lm299Tutorial .lm299-brand span,#lm299Tutorial h2 span{color:#52f2ad}
+#lm299Tutorial .lm299-beta{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid #4ab58770;border-radius:30px;background:#0d392bba;padding:7px 14px;font-weight:750;letter-spacing:.08em;font-size:10px;color:#b7f8d8;box-shadow:0 0 15px #30e5a317}
+#lm299Tutorial .lm299-beta i{width:8px;height:8px;border-radius:50%;background:#57f5af;box-shadow:0 0 12px #4bfab6;animation:lm299-beat 2.1s infinite}
+#lm299Tutorial .lm299-mascot-stage{width:min(100%,360px);height:clamp(178px,35dvh,320px);position:relative;display:grid;place-items:center;isolation:isolate;overflow:visible}
+#lm299Tutorial .lm299-mascot-stage picture{z-index:3;display:grid;place-items:center;width:100%;height:100%;animation:lm299-float 3.8s ease-in-out infinite}
+#lm299Tutorial .lm299-mascot-stage img{max-width:93%;max-height:100%;object-fit:contain;display:block;filter:drop-shadow(0 0 18px #24e5a44a)}
+#lm299Tutorial .lm299-platform{position:absolute;bottom:8%;width:82%;height:23%;border-radius:50%;background:radial-gradient(ellipse,#13d89e27 0,#22e7a138 48%,#63ffd5d0 50%,#11c89666 54%,#052a20 63%,#31d8a947 68%,transparent 69%);box-shadow:0 0 25px #12d69b55;transform:perspective(300px) rotateX(20deg)}
+#lm299Tutorial .lm299-beacon{position:absolute;bottom:14%;width:92%;height:86%;background:conic-gradient(from 0deg at 50% 90%,transparent 0 10deg,#17f5a41c 12deg 22deg,transparent 25deg 320deg,#17f5a41c 330deg 340deg,transparent 347deg);filter:blur(5px);animation:lm299-beat 3s infinite}
+#lm299Tutorial .lm299-orbit{position:absolute;bottom:8%;width:92%;height:26%;border:1px solid #54f6bf90;border-radius:50%;box-shadow:0 0 12px #4ff7b64d;animation:lm299-orbit 3.6s ease-out infinite}
+#lm299Tutorial .lm299-orbit-2{animation-delay:-1.8s}
+#lm299Tutorial .lm299-particles{position:absolute;inset:0;pointer-events:none;z-index:4}
+#lm299Tutorial .lm299-particles i{position:absolute;width:5px;height:5px;border-radius:50%;background:#b5ffdd;box-shadow:0 0 12px 3px #44f7a7;left:15%;bottom:20%;animation:lm299-particle 3s ease-in-out infinite}
+#lm299Tutorial .lm299-particles i:nth-child(2){left:82%;bottom:24%;animation-delay:-1s}
+#lm299Tutorial .lm299-particles i:nth-child(3){left:29%;bottom:33%;animation-delay:-2.1s;width:3px;height:3px}
+#lm299Tutorial .lm299-particles i:nth-child(4){left:71%;bottom:24%;animation-delay:-1.7s;width:3px;height:3px}
+#lm299Tutorial .lm299-particles i:nth-child(5){left:49%;bottom:16%;animation-delay:-.8s}
+#lm299Tutorial .lm299-intro-copy h2{font-size:clamp(27px,6vw,38px)!important;line-height:1.12;letter-spacing:-.04em;margin:0 0 12px;color:#f3fff8}
+#lm299Tutorial p{color:#bbd9cc;line-height:1.5;margin:0}
+#lm299Tutorial .lm299-intro-copy>p{font-size:clamp(14px,3vw,16px);max-width:430px}
+#lm299Tutorial .lm299-duration{font-size:12px!important;color:#9de4c4;margin:12px auto 0!important}
+#lm299Tutorial .lm299-intro-actions{display:grid;gap:10px;width:100%;max-width:430px}
+#lm299Tutorial button{touch-action:manipulation;font:inherit;cursor:pointer;min-height:44px;font-weight:750;border-radius:13px;box-sizing:border-box;margin:0}
+#lm299Tutorial button:focus-visible,#lm299Tutorial h2:focus-visible{outline:2px solid #bbffdd;outline-offset:3px}
+#lm299Tutorial .lm299-primary{position:relative;overflow:hidden;width:100%;display:flex;align-items:center;justify-content:center;gap:10px;padding:14px 18px;background:linear-gradient(180deg,#a6ffda 0,#42e6a1 38%,#16ae79 100%)!important;border:1px solid #a1ffdc;color:#04241a!important;box-shadow:0 0 24px #3dffc164,inset 0 1px 1px #d7ffe6;font-size:17px;font-weight:850}
+#lm299Tutorial .lm299-primary:after{content:"";position:absolute;inset:0;background:linear-gradient(112deg,transparent 25%,#fff6 48%,transparent 66%);transform:translateX(-110%);animation:lm299-shimmer 5s infinite;pointer-events:none}
+#lm299Tutorial .lm299-secondary,#lm299Tutorial .lm299-small-button{border:1px solid #4ab9939e;color:#ddffed!important;background:#0b382d!important;box-shadow:inset 0 0 14px #36dc9f12;padding:10px 18px}
+#lm299Tutorial .lm299-playing{display:flex;flex-direction:column;align-items:stretch;height:100%;min-height:0;padding-left:12px;padding-right:12px;max-width:620px;gap:9px}
+#lm299Tutorial .lm299-player-head,#lm299Tutorial .lm299-player-controls{position:static!important;background:none!important;box-shadow:none!important;border:0!important;margin:0!important;padding:0!important;min-height:0;flex:none;width:100%}
+#lm299Tutorial .lm299-player-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+#lm299Tutorial .lm299-player-head h2{font-size:18px;font-weight:800;margin:0;color:#f4fff8}
+#lm299Tutorial .lm299-player-head p{font-size:11px}
+#lm299Tutorial .lm299-small-button{padding:7px 15px}
+#lm299Tutorial .lm299-video-stage{flex:1 1 auto;min-height:0;display:flex;justify-content:center;align-items:center;overflow:hidden;border-radius:16px}
+#lm299Tutorial video{display:block;max-width:100%;max-height:100%;width:auto;height:100%;aspect-ratio:9/16;object-fit:contain;pointer-events:none;border-radius:14px;background:#041c1b}
+#lm299Tutorial .lm299-player-controls{display:grid;gap:5px}
+#lm299Tutorial progress{appearance:none;width:100%;height:5px;border:none;border-radius:10px;overflow:hidden;background:#31594c;display:block}
+#lm299Tutorial progress::-webkit-progress-bar{background:#31594c;border-radius:10px}
+#lm299Tutorial progress::-webkit-progress-value{background:#50f2aa;border-radius:10px}
+#lm299Tutorial progress::-moz-progress-bar{background:#50f2aa;border-radius:10px}
+#lm299Tutorial .lm299-playback-row{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:12px;color:#a7ebcd}
+#lm299Tutorial .lm299-playback-row button{display:flex;align-items:center;gap:9px;font-size:14px;min-width:105px;justify-content:center}
+#lm299Tutorial .lm299-pause-icon{display:inline-block;width:11px;height:12px;border-left:3px solid currentColor;border-right:3px solid currentColor;box-sizing:border-box}
+#lm299Tutorial .is-paused .lm299-pause-icon{width:0;height:0;border:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:10px solid currentColor}
+#lm299Tutorial .lm299-text-button{min-height:28px;background:transparent!important;border:0;color:#a8d8c6!important;box-shadow:none!important;font-size:11px;text-decoration:underline;padding:0}
+#lm299Tutorial .lm299-guide{display:grid;align-content:center;gap:13px}
+#lm299Tutorial .lm299-guide ol{display:grid;gap:12px;margin:5px 0 12px;padding-left:25px;color:#d7efe3;font-size:14px}
+#lm299Tutorial .lm299-guide li::marker{color:#56f5b2;font-weight:bold}
+#lm299Tutorial .lm299-guide li strong{color:#f3fff8}
+@keyframes lm299-float{50%{transform:translateY(-8px)}}
+@keyframes lm299-beat{50%{opacity:.55}}
+@keyframes lm299-orbit{from{transform:scale(.77);opacity:.9}to{transform:scale(1.24);opacity:0}}
+@keyframes lm299-particle{0%,100%{transform:translateY(0);opacity:0}40%{opacity:1}85%{transform:translateY(-65px);opacity:0}}
+@keyframes lm299-shimmer{0%,65%{transform:translateX(-110%)}90%,100%{transform:translateX(110%)}}
+@media(max-height:660px){#lm299Tutorial .lm299-intro{gap:8px;justify-content:flex-start}#lm299Tutorial .lm299-mascot-stage{height:175px}#lm299Tutorial .lm299-intro-copy h2{font-size:26px!important}#lm299Tutorial .lm299-intro-copy>p{font-size:13px}#lm299Tutorial .lm299-primary{padding:11px 14px}}
+@media(prefers-reduced-motion:reduce){#lm299Tutorial *,#lm299Tutorial *:before,#lm299Tutorial *:after,.lm299-replay-card{animation:none!important}}
